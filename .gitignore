@@ -1,0 +1,4 @@
+data/raw/
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+scripts/.ipynb_checkpoints/
